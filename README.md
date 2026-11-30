@@ -2,7 +2,8 @@
 
 A static, single-page diagnostic tool that helps an independent or small-chain restaurant assess its readiness to consolidate its software onto one integrated platform. It returns a readiness profile across seven dimensions and a recommendation, with the rule and sources behind it.
 
-- **Use it:** open `dist/index.html` in a browser. It is one self-contained file: no server and no network access needed.
+- **Try it online:** https://ethanzebedee.github.io/restaurant-consolidation-diagnostic/ (rebuilt and redeployed on every push to `main` after the tests pass).
+- **Use it offline:** open `dist/index.html` in a browser. It is one self-contained file: no server and no network access needed.
 - **Build it:** `npm install`, then `npm run build`. Use `npm run dev` for a live-reloading development server.
 - **Test the logic:** `npm test` (Node 20 or later).
 - **Rerun the evaluation:** `npm run build && npm run evaluate` (needs Google Chrome).
