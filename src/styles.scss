@@ -1,0 +1,239 @@
+@use '@carbon/react/scss/config' with ($css--font-face: false);
+// Only the Carbon styles this page uses, to keep the single-file build small.
+@use '@carbon/react/scss/reset';
+@use '@carbon/react/scss/grid';
+@use '@carbon/react/scss/layout';
+@use '@carbon/react/scss/layer';
+@use '@carbon/react/scss/zone';
+@use '@carbon/react/scss/components/accordion';
+@use '@carbon/react/scss/components/button';
+@use '@carbon/react/scss/components/data-table';
+@use '@carbon/react/scss/components/form';
+@use '@carbon/react/scss/components/link';
+@use '@carbon/react/scss/components/list';
+@use '@carbon/react/scss/components/notification';
+@use '@carbon/react/scss/components/progress-indicator';
+@use '@carbon/react/scss/components/radio-button';
+@use '@carbon/react/scss/components/tag';
+@use '@carbon/react/scss/components/tile';
+@use '@carbon/styles/scss/components/ui-shell/header';
+@use '@carbon/react/scss/theme' as *;
+@use '@carbon/react/scss/spacing' as *;
+@use '@carbon/react/scss/type' as *;
+@use '@carbon/react/scss/breakpoint' as *;
+
+// Fonts are bundled into the page; nothing is fetched from a font service.
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../node_modules/@ibm/plex-sans/fonts/complete/woff2/IBMPlexSans-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../node_modules/@ibm/plex-sans/fonts/complete/woff2/IBMPlexSans-SemiBold.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'IBM Plex Serif';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../node_modules/@ibm/plex-serif/fonts/complete/woff2/IBMPlexSerif-Medium.woff2') format('woff2');
+}
+
+$serif: 'IBM Plex Serif', Georgia, serif;
+
+html, body { background: $background; color: $text-primary; }
+
+.page {
+  max-width: 82rem;
+  margin: 0 auto;
+  padding: calc(3rem + #{$spacing-09}) $spacing-05 $spacing-10;
+}
+
+// Intro
+.intro {
+  max-width: 48rem;
+  margin-bottom: $spacing-09;
+  padding-inline: $spacing-05;
+  @include breakpoint(md) { padding-inline: $spacing-07; }
+
+  &__eyebrow { @include type-style('label-02'); color: $text-secondary; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: $spacing-04; }
+  &__title { font-family: $serif; font-weight: 500; font-size: 2.5rem; line-height: 1.15; letter-spacing: -0.01em; margin-bottom: $spacing-05; }
+  &__lede { @include type-style('body-02'); color: $text-secondary; margin-bottom: $spacing-06; }
+  &__notice { max-width: none; }
+
+  @include breakpoint-down(md) { &__title { font-size: 1.875rem; } }
+}
+
+// Questionnaire
+.questionnaire__steps {
+  position: sticky;
+  top: calc(3rem + #{$spacing-07});
+  align-self: start;
+}
+
+.questionnaire__body form {
+  max-width: 44rem;
+  border-top: 4px solid $border-interactive;
+  background: $layer-01;
+  padding: $spacing-07 $spacing-07 $spacing-06;
+
+  @include breakpoint-down(md) { padding: $spacing-06 $spacing-05; }
+}
+
+.step__count { @include type-style('label-02'); color: $text-secondary; margin-bottom: $spacing-03; }
+.step__title {
+  font-family: $serif; font-weight: 500; font-size: 1.75rem; line-height: 1.25;
+  display: flex; flex-wrap: wrap; align-items: center; gap: $spacing-03;
+  margin-bottom: $spacing-04;
+  &:focus { outline: none; }
+}
+.step__tag { margin: 0; }
+.step__intro { @include type-style('body-02'); color: $text-secondary; margin-bottom: $spacing-07; }
+.step__error { max-width: none; margin-bottom: $spacing-06; }
+.step__actions { display: flex; flex-wrap: wrap; gap: $spacing-05; margin-top: $spacing-07; }
+
+.question {
+  padding: $spacing-06 0;
+  border-top: 1px solid $border-subtle-01;
+
+  .cds--fieldset { margin-bottom: 0; }
+  .cds--radio-button-group--vertical .cds--radio-button-wrapper { margin-bottom: $spacing-04; }
+  .cds--radio-button__label { @include type-style('body-02'); }
+  legend.cds--label { margin-bottom: $spacing-05; }
+  .cds--form__helper-text { @include type-style('helper-text-02'); margin-top: -$spacing-03; margin-bottom: $spacing-05; }
+}
+.question__legend { @include type-style('heading-compact-02'); color: $text-primary; }
+.question__num { color: $text-secondary; margin-right: $spacing-02; }
+
+// Results
+.results__title { font-family: $serif; font-weight: 500; font-size: 2rem; margin-bottom: $spacing-06; &:focus { outline: none; } }
+.results__section { margin-top: $spacing-09; max-width: 56rem; }
+.results__section h3 { @include type-style('heading-03'); margin-bottom: $spacing-05; }
+
+.recommendation {
+  max-width: 56rem;
+  border-left: 6px solid $border-interactive;
+  padding: $spacing-07;
+
+  &__eyebrow { @include type-style('label-02'); color: $text-secondary; text-transform: uppercase; letter-spacing: 0.08em; }
+  &__summary { @include type-style('body-02'); }
+}
+.outcome { font-family: $serif; font-weight: 500; font-size: 2.25rem; line-height: 1.2; margin: $spacing-03 0 $spacing-05; }
+
+.rules { margin-bottom: $spacing-05; }
+.rules li { @include type-style('body-02'); margin-bottom: $spacing-04; }
+.small { @include type-style('helper-text-02'); color: $text-secondary; }
+
+.safeguards { list-style: none; padding: 0; margin: 0 0 $spacing-05; }
+.safeguard {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr;
+  gap: $spacing-05;
+  align-items: start;
+  padding: $spacing-05 0;
+  border-bottom: 1px solid $border-subtle-01;
+  &:first-child { border-top: 1px solid $border-subtle-01; }
+
+  p { @include type-style('body-01'); }
+  @include breakpoint-down(md) { grid-template-columns: 1fr; gap: $spacing-03; }
+}
+.safeguard__tag { margin: 0; justify-self: start; }
+.safeguard-note { font-weight: 600; margin-top: $spacing-02; }
+.cite { color: $text-secondary; }
+
+.dimension-results { display: grid; gap: $spacing-05; }
+.dimension-result {
+  padding: $spacing-06;
+  p { @include type-style('body-01'); margin-top: $spacing-03; }
+}
+.dimension-head {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: $spacing-03;
+  h3 { @include type-style('heading-03'); margin: 0; display: flex; align-items: center; gap: $spacing-03; }
+}
+.level-text { @include type-style('body-02'); margin: 0 !important; }
+.role { @include type-style('label-02') ; color: $text-secondary; text-transform: uppercase; letter-spacing: 0.06em; }
+.basis { color: $text-secondary; }
+.sources-label { font-weight: 600; }
+.li-answers { margin-top: $spacing-03; margin-left: $spacing-05; }
+
+// Level scale: three bands with a marker at the mean
+.scale { margin: $spacing-05 0 $spacing-03; }
+.scale__labels,
+.scale__track {
+  display: grid;
+  grid-template-columns: 37.5% 25% 37.5%;
+}
+.scale__labels {
+  margin-bottom: $spacing-02;
+  span { @include type-style('label-01'); color: $text-secondary; text-align: center; }
+}
+.scale--low .scale__labels span:nth-child(1),
+.scale--medium .scale__labels span:nth-child(2),
+.scale--high .scale__labels span:nth-child(3) { color: $text-primary; font-weight: 600; }
+.scale__track {
+  position: relative;
+  height: 1.25rem;
+  border: 1px solid $border-strong-01;
+}
+.scale__band {
+  background: $layer-02;
+  & + & { border-left: 1px solid $border-strong-01; }
+}
+.scale--low .scale__band--low,
+.scale--medium .scale__band--medium,
+.scale--high .scale__band--high {
+  background: $border-interactive;
+}
+.scale__marker {
+  position: absolute;
+  top: -6px;
+  bottom: -6px;
+  width: 4px;
+  margin-left: -2px;
+  background: $text-primary;
+}
+.scale__ticks {
+  position: relative;
+  height: 1.25rem;
+  @include type-style('helper-text-01');
+  color: $text-secondary;
+  span { position: absolute; top: 2px; transform: translateX(-50%); }
+  span:nth-child(1) { left: 0; transform: none; }
+  span:nth-child(2) { left: 37.5%; }
+  span:nth-child(3) { left: 62.5%; }
+  span:nth-child(4) { right: 0; transform: none; }
+}
+
+.answers-table { background: transparent; }
+.reference-list { list-style: none; padding: 0; li { @include type-style('body-01'); margin-bottom: $spacing-04; overflow-wrap: anywhere; } }
+.results__actions { display: flex; flex-wrap: wrap; gap: $spacing-05; margin-top: $spacing-09; }
+
+.site-footer {
+  max-width: 82rem;
+  margin: 0 auto;
+  padding: $spacing-07 $spacing-07 $spacing-09;
+  border-top: 1px solid $border-subtle-01;
+  color: $text-secondary;
+  p { @include type-style('helper-text-02'); max-width: 48rem; margin-bottom: $spacing-03; }
+}
+
+.print-only { display: none; }
+
+@media print {
+  .cds--header, .no-print, .questionnaire__steps, .results__actions { display: none !important; }
+  .print-only { display: block; }
+  .page { padding-top: 0; }
+  .intro__lede { display: none; }
+  .dimension-result, .safeguard, .recommendation, .cds--data-table tr { break-inside: avoid; }
+  .scale__band, .scale__marker { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+// Context tags are short labels; show them in full rather than truncating on small screens.
+.step__tag, .dimension-head .cds--tag { max-width: none; }
+.step__tag .cds--tag__label, .dimension-head .cds--tag__label { overflow: visible; text-overflow: clip; }
