@@ -1,0 +1,23 @@
+{
+  "name": "consolidation-diagnostic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static diagnostic tool for SME restaurant SaaS consolidation readiness",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/add_csp.mjs",
+    "test": "node --test tests/*.test.js",
+    "evaluate": "node scripts/run_profiles.js"
+  },
+  "dependencies": {
+    "@carbon/react": "^1.121.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "sass": "^1.108.2",
+    "vite": "^8.3.8",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
