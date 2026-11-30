@@ -1,0 +1,340 @@
+[
+  {
+    "id": "A",
+    "description": "single-location independent; no dedicated IT staff; several separate cloud services",
+    "answers": {
+      "CS1": "separate",
+      "IN1": 3,
+      "IN2": 3,
+      "IN3": 3,
+      "PF1": 3,
+      "PF2": 3,
+      "MC1": 2,
+      "MC2": 2,
+      "MC3": 1,
+      "MC4": 2,
+      "SR1": 3,
+      "SR2": 3,
+      "SR3": 2,
+      "EP1": 3,
+      "EP2": 3,
+      "GE1": 3,
+      "GE2": "unsure",
+      "GE3": "unsure",
+      "LI1": "unsure",
+      "LI2": "unsure",
+      "LI3": 3
+    },
+    "dom": {
+      "outcome": "Partial consolidation, introduced in stages",
+      "rules": [
+        "Integration need is Medium, so the tool recommends partial consolidation at most.",
+        "You currently run mostly separate systems, so the recommendation stands as worked out above.",
+        "External pressure and support is Medium. This is shown for context and does not change the recommendation."
+      ],
+      "levels": [
+        "Integration need: Medium (3.0 out of 5)",
+        "Platform fit: Medium (3.0 out of 5)",
+        "Management capacity: Low (1.8 out of 5)",
+        "Staff digital readiness: Medium (2.7 out of 5)",
+        "External pressure and support: Medium (3.0 out of 5)",
+        "Governance exposure: Medium (3.0 out of 5)",
+        "Lock-in exposure: Medium (3.0 out of 5)"
+      ],
+      "safeguards": [
+        "CheckConfirm you can export your data in a standard format, such as CSV. (Opara-Martins et al., 2016, p. 16)Not sure: verify before signing.",
+        "CheckGet written exit terms that state how your data is returned or deleted if you leave. (Opara-Martins et al., 2016, p. 16; GDPR, 2016, Art. 28(3)(g))Not sure: verify before signing.",
+        "ActionKeep a written data-processing agreement with every supplier that handles personal data. (GDPR, 2016, Art. 28(3))Action: find out whether this is in place.",
+        "ActionKeep a list of your payment-related service providers and review their security compliance every year. (PCI Security Standards Council, 2024, pp. 315–319)Action: find out whether this is in place."
+      ]
+    },
+    "levels": {
+      "IN": {
+        "mean": 3,
+        "level": "Medium"
+      },
+      "PF": {
+        "mean": 3,
+        "level": "Medium"
+      },
+      "MC": {
+        "mean": 1.75,
+        "level": "Low"
+      },
+      "SR": {
+        "mean": 2.6666666666666665,
+        "level": "Medium"
+      },
+      "EP": {
+        "mean": 3,
+        "level": "Medium"
+      },
+      "GE": {
+        "mean": 3,
+        "level": "Medium",
+        "basis": "GE1"
+      },
+      "LI": {
+        "mean": 3,
+        "level": "Medium",
+        "basis": "LI3"
+      }
+    },
+    "outcome": "partial",
+    "target": "partial",
+    "baseTarget": "partial"
+  },
+  {
+    "id": "B",
+    "description": "chain of three to five locations",
+    "answers": {
+      "CS1": "separate",
+      "IN1": 3,
+      "IN2": 3,
+      "IN3": 3,
+      "PF1": 3,
+      "PF2": 3,
+      "MC1": 4,
+      "MC2": 4,
+      "MC3": 3,
+      "MC4": 4,
+      "SR1": 3,
+      "SR2": 3,
+      "SR3": 3,
+      "EP1": 3,
+      "EP2": 3,
+      "GE1": 3,
+      "GE2": "unsure",
+      "GE3": "unsure",
+      "LI1": "unsure",
+      "LI2": "unsure",
+      "LI3": 3
+    },
+    "dom": {
+      "outcome": "Partial consolidation, introduced in stages",
+      "rules": [
+        "Integration need is Medium, so the tool recommends partial consolidation at most.",
+        "You currently run mostly separate systems, so the recommendation stands as worked out above.",
+        "External pressure and support is Medium. This is shown for context and does not change the recommendation."
+      ],
+      "levels": [
+        "Integration need: Medium (3.0 out of 5)",
+        "Platform fit: Medium (3.0 out of 5)",
+        "Management capacity: High (3.8 out of 5)",
+        "Staff digital readiness: Medium (3.0 out of 5)",
+        "External pressure and support: Medium (3.0 out of 5)",
+        "Governance exposure: Medium (3.0 out of 5)",
+        "Lock-in exposure: Medium (3.0 out of 5)"
+      ],
+      "safeguards": [
+        "CheckConfirm you can export your data in a standard format, such as CSV. (Opara-Martins et al., 2016, p. 16)Not sure: verify before signing.",
+        "CheckGet written exit terms that state how your data is returned or deleted if you leave. (Opara-Martins et al., 2016, p. 16; GDPR, 2016, Art. 28(3)(g))Not sure: verify before signing.",
+        "ActionKeep a written data-processing agreement with every supplier that handles personal data. (GDPR, 2016, Art. 28(3))Action: find out whether this is in place.",
+        "ActionKeep a list of your payment-related service providers and review their security compliance every year. (PCI Security Standards Council, 2024, pp. 315–319)Action: find out whether this is in place."
+      ]
+    },
+    "levels": {
+      "IN": {
+        "mean": 3,
+        "level": "Medium"
+      },
+      "PF": {
+        "mean": 3,
+        "level": "Medium"
+      },
+      "MC": {
+        "mean": 3.75,
+        "level": "High"
+      },
+      "SR": {
+        "mean": 3,
+        "level": "Medium"
+      },
+      "EP": {
+        "mean": 3,
+        "level": "Medium"
+      },
+      "GE": {
+        "mean": 3,
+        "level": "Medium",
+        "basis": "GE1"
+      },
+      "LI": {
+        "mean": 3,
+        "level": "Medium",
+        "basis": "LI3"
+      }
+    },
+    "outcome": "partial",
+    "target": "partial",
+    "baseTarget": "partial"
+  },
+  {
+    "id": "C",
+    "description": "partway through consolidation; integrated PoS plus separate back-office system",
+    "answers": {
+      "CS1": "core",
+      "IN1": 1,
+      "IN2": 3,
+      "IN3": 3,
+      "PF1": 3,
+      "PF2": 3,
+      "MC1": 3,
+      "MC2": 3,
+      "MC3": 3,
+      "MC4": 3,
+      "SR1": 3,
+      "SR2": 3,
+      "SR3": 3,
+      "EP1": 3,
+      "EP2": 3,
+      "GE1": 2,
+      "GE2": "unsure",
+      "GE3": "unsure",
+      "LI1": "unsure",
+      "LI2": "unsure",
+      "LI3": 3
+    },
+    "dom": {
+      "outcome": "Keep your current setup",
+      "rules": [
+        "Integration need is Low, so consolidating would offer little benefit. The starting point is to retain separate cloud services.",
+        "You already run an integrated core plus some separate tools. Your answers do not support going further, and undoing consolidation would bring its own switching costs (Opara-Martins et al., 2016, pp. 11, 16), so the tool recommends keeping your current setup.",
+        "External pressure and support is Medium. This is shown for context and does not change the recommendation."
+      ],
+      "levels": [
+        "Integration need: Low (2.3 out of 5)",
+        "Platform fit: Medium (3.0 out of 5)",
+        "Management capacity: Medium (3.0 out of 5)",
+        "Staff digital readiness: Medium (3.0 out of 5)",
+        "External pressure and support: Medium (3.0 out of 5)",
+        "Governance exposure: Low (2.0 out of 5)",
+        "Lock-in exposure: Medium (3.0 out of 5)"
+      ],
+      "safeguards": [
+        "CheckConfirm you can export your data in a standard format, such as CSV. (Opara-Martins et al., 2016, p. 16)Not sure: check your current contract.",
+        "CheckGet written exit terms that state how your data is returned or deleted if you leave. (Opara-Martins et al., 2016, p. 16; GDPR, 2016, Art. 28(3)(g))Not sure: check your current contract.",
+        "ActionKeep a written data-processing agreement with every supplier that handles personal data. (GDPR, 2016, Art. 28(3))Action: find out whether this is in place.",
+        "ActionKeep a list of your payment-related service providers and review their security compliance every year. (PCI Security Standards Council, 2024, pp. 315–319)Action: find out whether this is in place."
+      ]
+    },
+    "levels": {
+      "IN": {
+        "mean": 2.3333333333333335,
+        "level": "Low"
+      },
+      "PF": {
+        "mean": 3,
+        "level": "Medium"
+      },
+      "MC": {
+        "mean": 3,
+        "level": "Medium"
+      },
+      "SR": {
+        "mean": 3,
+        "level": "Medium"
+      },
+      "EP": {
+        "mean": 3,
+        "level": "Medium"
+      },
+      "GE": {
+        "mean": 2,
+        "level": "Low",
+        "basis": "GE1"
+      },
+      "LI": {
+        "mean": 3,
+        "level": "Medium",
+        "basis": "LI3"
+      }
+    },
+    "outcome": "keep",
+    "target": "retain",
+    "baseTarget": "retain"
+  },
+  {
+    "id": "D",
+    "description": "single-site café running only a PoS and one other cloud tool",
+    "answers": {
+      "CS1": "separate",
+      "IN1": 1,
+      "IN2": 3,
+      "IN3": 3,
+      "PF1": 3,
+      "PF2": 3,
+      "MC1": 2,
+      "MC2": 2,
+      "MC3": 1,
+      "MC4": 2,
+      "SR1": 3,
+      "SR2": 3,
+      "SR3": 2,
+      "EP1": 3,
+      "EP2": 3,
+      "GE1": 2,
+      "GE2": "unsure",
+      "GE3": "unsure",
+      "LI1": "unsure",
+      "LI2": "unsure",
+      "LI3": 3
+    },
+    "dom": {
+      "outcome": "Retain separate cloud services",
+      "rules": [
+        "Integration need is Low, so consolidating would offer little benefit. The starting point is to retain separate cloud services.",
+        "You currently run mostly separate systems, so the recommendation stands as worked out above.",
+        "External pressure and support is Medium. This is shown for context and does not change the recommendation."
+      ],
+      "levels": [
+        "Integration need: Low (2.3 out of 5)",
+        "Platform fit: Medium (3.0 out of 5)",
+        "Management capacity: Low (1.8 out of 5)",
+        "Staff digital readiness: Medium (2.7 out of 5)",
+        "External pressure and support: Medium (3.0 out of 5)",
+        "Governance exposure: Low (2.0 out of 5)",
+        "Lock-in exposure: Medium (3.0 out of 5)"
+      ],
+      "safeguards": [
+        "ActionKeep a written data-processing agreement with every supplier that handles personal data. (GDPR, 2016, Art. 28(3))Action: find out whether this is in place.",
+        "ActionKeep a list of your payment-related service providers and review their security compliance every year. (PCI Security Standards Council, 2024, pp. 315–319)Action: find out whether this is in place."
+      ]
+    },
+    "levels": {
+      "IN": {
+        "mean": 2.3333333333333335,
+        "level": "Low"
+      },
+      "PF": {
+        "mean": 3,
+        "level": "Medium"
+      },
+      "MC": {
+        "mean": 1.75,
+        "level": "Low"
+      },
+      "SR": {
+        "mean": 2.6666666666666665,
+        "level": "Medium"
+      },
+      "EP": {
+        "mean": 3,
+        "level": "Medium"
+      },
+      "GE": {
+        "mean": 2,
+        "level": "Low",
+        "basis": "GE1"
+      },
+      "LI": {
+        "mean": 3,
+        "level": "Medium",
+        "basis": "LI3"
+      }
+    },
+    "outcome": "retain",
+    "target": "retain",
+    "baseTarget": "retain"
+  }
+]
