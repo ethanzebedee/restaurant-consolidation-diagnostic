@@ -84,9 +84,9 @@ These follow the brief or fill small gaps. They probably need no report text, bu
 
 ## 3. Still open
 
-- **GitHub Pages.** It needs a GitHub repository. The tool works when `index.html` is opened directly from disk, so the walkthrough PDFs do not depend on it.
+- **GitHub Pages.** The repository is at https://github.com/ethanzebedee/restaurant-consolidation-diagnostic. Pages still needs to be switched on to serve `dist/index.html`. The tool also works when opened directly from disk, so the walkthrough PDFs do not depend on it.
 - **Profile inputs.** Approved and frozen on 8 November 2026 (SHA-256 and time in `evaluation/results.md`), then run. Emailing `profile_inputs.md` to yourself or Grace still adds an independent timestamp.
-- **Draft word count.** The edits above add roughly 400 words in total (Sections 3.3, 4.1, 4.3, 4.5, 5.4 and 6). The draft is at about 5,247 of 6,000, so they fit, but trim the optional ones (thresholds in 4.3, the CSP line in 4.4) if space gets tight.
+- **Draft word count.** The edits above add roughly 400 words in total (Sections 3.3, 4.1, 4.3, 4.5, 5.4 and 6). The draft was at about 5,247 of 6,000 when these were written; v0.18 is at about 5,970 including the title and contents pages, so trim before submission, starting with the optional ones (thresholds in 4.3, the CSP line in 4.4).
 
 ## 4. Testing
 
@@ -118,4 +118,4 @@ The first interface was plain HTML, CSS and JavaScript. It was replaced because 
 
 **Effect on the evaluation.** The four profiles were rerun from the same frozen inputs on the new interface and gave identical outcomes, levels and rule text (`evaluation/results.md`, Section 7). The first run's PDFs and screenshots are kept in `evaluation/v1-vanilla/`.
 
-**Possible draft change (not applied).** Section 4.1 could say how the interface was built, for example: "The interface was built with IBM's open-source Carbon Design System, chosen for its tested accessibility, and runs as a single static web page." About +25 words. This file supersedes Section 3's GitHub Pages note: publish `dist/index.html` rather than the project root.
+**Draft change (applied in v0.18).** Section 4.1 now says: "The interface was built with IBM's open-source Carbon Design System (IBM, n.d.), chosen for its tested accessibility, and runs as a single static web page." IBM (n.d.) was added to the references. This file supersedes Section 3's GitHub Pages note: publish `dist/index.html` rather than the project root.
